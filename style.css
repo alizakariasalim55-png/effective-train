@@ -128,3 +128,113 @@ footer { text-align: center; padding: 20px; background: #111; color: #fff; }
   .menu li { padding: 14px 30px; border-top: 1px solid rgba(255,255,255,.2); }
   .flotte { width: 80px; height: 80px; }
 }
+/* =====================================
+   TODO LIST - DESIGN
+===================================== */
+
+.todo-app {
+    max-width: 550px;
+    margin: 50px auto;
+    padding: 30px;
+    background-color: #ffffff;
+    border-radius: 16px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+}
+
+.todo-app h2 {
+    text-align: center;
+    color: #292d3e;
+    margin-bottom: 25px;
+    font-size: 28px;
+}
+
+/* Zone de saisie */
+.todo-form {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+.todo-form input {
+    flex: 1;
+    min-width: 0;
+    padding: 13px;
+    border: 1px solid #d9dce5;
+    border-radius: 8px;
+    font-size: 15px;
+    outline: none;
+}
+
+.todo-form input:focus {
+    border-color: #635bdb;
+}
+
+/* Bouton Ajouter */
+.add-btn {
+    padding: 12px 18px;
+    background-color: #635bdb;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.add-btn:hover {
+    background-color: #4940bd;
+}
+
+/* Liste des tâches */
+.task-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.task-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding: 14px;
+    margin-bottom: 12px;
+    background-color: #f5f6fa;
+    border-radius: 9px;
+}
+
+/* Tâches terminées */
+.completed {
+    text-decoration: line-through;
+    color: #999999;
+}
+
+/* Bouton Supprimer */
+.delete-btn {
+    padding: 9px 12px;
+    background-color: #e74c3c;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.delete-btn:hover {
+    background-color: #c0392b;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    .todo-app {
+        margin: 20px auto;
+        padding: 18px;
+    }
+
+    .todo-form {
+        flex-direction: column;
+    }
+
+    .add-btn {
+        width: 100%;
+    }
+}
