@@ -238,3 +238,16 @@ footer { text-align: center; padding: 20px; background: #111; color: #fff; }
         width: 100%;
     }
 }
+/* ===== Compteur, mode sombre et tâches (Sprint Review) ===== */
+#counter { text-align: center; margin: 10px 0; }
+.task-list li { display: flex; justify-content: space-between; align-items: center; padding: 8px 0; border-bottom: 1px solid #ddd; cursor: pointer; }
+.task-list li.done span { text-decoration: line-through; color: #999; }
+body.dark { background: #121212; color: #eee; }
+body.dark .todo-app { background: #1e1e1e; }
+body.dark .todo-form input { background: #2a2a2a; color: #eee; border-color: #444; }
+body.dark .task-list li { border-color: #333; }
+
+/* ===== Correctifs mode sombre ===== */
+body.dark .todo-app h2 { color: #8ab4ff; }
+#theme-btn { display: block; margin: 10px auto; padding: 8px 14px; border: none; border-radius: 8px; background: #5b4bdb; color: #fff; cursor: pointer; }
+#theme-btn:hover { background: #4a3bc4; }

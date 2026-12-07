@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mon Site</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+ <section id="todolist" class="section">
+  <div class="todo-app">
+    <h2>Ma To-Do List</h2>
+    <button id="theme-btn">Mode sombre</button>
+    <p id="counter">0 tâche restante</p>
+
+    <div class="todo-form">
+      <input type="text" id="task-input" placeholder="Nouvelle tâche">
+      <button class="add-btn" id="add-btn">Ajouter</button>
+    </div>
+
+    <ul class="task-list" id="task-list"></ul>
+  </div>
+</section>
+
+  <!-- IMAGES FLOTTANTES (avant le nav) -->
+  <div class="flottantes">
+    <img src="images/image1.jpg" alt="Image 1" class="flotte f1">
+    <img src="images/image2.jpg" alt="Image 2" class="flotte f2">
+    <img src="images/image3.jpg" alt="Image 3" class="flotte f3">
+  </div>
+
+  <nav class="navbar">
+    <div class="logo">MonSite</div>
+    <button class="burger" id="burger" aria-label="Menu">&#9776;</button>
+    <ul class="menu" id="menu">
+      <li><a href="#accueil">Accueil</a></li>
+      <li><a href="#apropos">À propos</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <header id="accueil" class="hero">
+    <h1>Bienvenue sur mon site</h1>
+    <p>Un site simple, rapide et moderne.</p>
+    <a href="#contact" class="btn">Nous contacter</a>
+  </header>
+
+  <section id="apropos" class="section">
+    <h2>À propos</h2>
+    <p>Écris ici la présentation de ton site ou de ton entreprise.</p>
+  </section>
+
+  <section id="services" class="section gris">
+    <h2>Services</h2>
+    <div class="cartes">
+      <div class="carte"><h3>Service 1</h3><p>Description du service.</p></div>
+      <div class="carte"><h3>Service 2</h3><p>Description du service.</p></div>
+      <div class="carte"><h3>Service 3</h3><p>Description du service.</p></div>
+    </div>
+  </section>
+
+  <section id="contact" class="section">
+    <h2>Contact</h2>
+    <form id="formContact" action="traitement.php" method="POST">
+      <input type="text" name="nom" placeholder="Votre nom" required>
+      <input type="email" name="email" placeholder="Votre email" required>
+      <textarea name="message" rows="5" placeholder="Votre message" required></textarea>
+      <button type="submit" class="btn">Envoyer</button>
+      <p id="retour"></p>
+    </form>
+  </section>
+
+  <footer>© 2026 MonSite - Tous droits réservés</footer>
+  <input type="text" id="taskInput" placeholder="Nouvelle tâche">
+<button type="button" class="add-btn" id="addTask">Ajouter</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
