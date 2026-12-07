@@ -7,6 +7,20 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+ <section id="todolist" class="section">
+  <div class="todo-app">
+    <h2>Ma To-Do List</h2>
+    <button id="theme-btn">Mode sombre</button>
+    <p id="counter">0 tâche restante</p>
+
+    <div class="todo-form">
+      <input type="text" id="task-input" placeholder="Nouvelle tâche">
+      <button class="add-btn" id="add-btn">Ajouter</button>
+    </div>
+
+    <ul class="task-list" id="task-list"></ul>
+  </div>
+</section>
 
   <!-- IMAGES FLOTTANTES (avant le nav) -->
   <div class="flottantes">
@@ -58,6 +72,8 @@
   </section>
 
   <footer>© 2026 MonSite - Tous droits réservés</footer>
+  <input type="text" id="taskInput" placeholder="Nouvelle tâche">
+<button type="button" class="add-btn" id="addTask">Ajouter</button>
 
   <script src="script.js"></script>
 </body>

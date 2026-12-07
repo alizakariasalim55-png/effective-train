@@ -1,0 +1,12 @@
+.todo-form { display: flex; gap: 8px; }
+.todo-form input { flex: 1; padding: 10px; }
+.task-list { list-style: none; padding: 0; }
+.task-list li { display: flex; justify-content: space-between; align-items: center; padding: 8px 0; border-bottom: 1px solid #ddd; cursor: pointer; }
+.task-list li.done span { text-decoration: line-through; color: #999; }
+#counter { text-align: center; }
+body.dark { background: #121212; color: #eee; }
+body.dark .todo-app { background: #1e1e1e; }
+@media (max-width: 480px) {
+  .todo-form { flex-wrap: wrap; }
+  .todo-form .add-btn { width: 100%; }
+}
